@@ -1,0 +1,17 @@
+.card{
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background: linear-gradient(45deg, #0062FF, #1AD7FD);
+}
+.card h3{
+    margin-top: 80px;
+    color: white;
+    font-family: fantasy;
+}
+.custom-edit-btn{
+    display: none;
+}
+
+/* add user form styles */

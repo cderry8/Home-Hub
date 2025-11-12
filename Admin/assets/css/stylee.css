@@ -1,0 +1,306 @@
+
+:root {
+    --main-font-1: "Josefin Sans Regular", sans-serif;
+    --main-font-2: "Josefin Sans Light", sans-serif;
+    --secondary-font: "SourceSansPro Regular", sans-serif;
+    --main-color: #717ff5;
+    --white-pinkish-color : #F5F5F5;
+    --white-color: #081b29;
+}
+
+/* BASIC STYLES */
+
+html {
+    color: var(--white-color);
+    font-size: 10px;
+    font-family: var(--main-font-1);
+    scroll-behavior: smooth;
+}
+
+
+
+
+
+/* BASIC & REUSABLE CLASSES */
+
+
+.text-green {
+    color: var(--main-color);
+}
+
+.text-white {
+    color: var(--white-color);
+}
+
+.container {
+    width: 100%;
+    max-width: 120rem;
+    padding: 0 2.4rem;
+    margin: 0 auto;
+}
+button{
+    color: white;
+}
+
+.container-medium {
+    max-width: 110rem;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+}
+
+.col-2 {
+    margin-bottom: 5rem;
+    flex-basis: 90%;
+    min-width: 30rem;
+    margin-left: 30px;
+}
+
+.col-3 {
+    flex-basis: 30%;
+    min-width: 25rem;
+    margin-bottom: 5rem;
+}
+
+.padding-right {
+    padding-right: 8rem;
+}
+
+.text-box {
+    width: 100%;
+    max-width: 40rem;
+}
+
+.text-box p {
+    margin: 4rem 0;
+}
+.room-info h4{
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin-bottom: 1.6rem;
+    text-transform: uppercase; /* Moved from h2, h4 */
+    letter-spacing: .2rem; /* Moved from h2, h4 */
+}
+.room-info p{
+    font-size: 2.1rem;
+    font-family: var(--main-font-2);
+    line-height: 1.5;
+    font-weight: 200;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: transparent;
+    border: .1rem solid var(--white-color);
+    border-radius: .2rem;
+    cursor: pointer;
+    outline: none;
+    padding: 2rem 4rem;
+    text-transform: uppercase;
+    font-family: inherit;
+    font-size: 1.2rem;
+    font-weight: 400;
+    letter-spacing: .2rem;
+    overflow: hidden;
+    position: relative;
+    font-weight: bold;
+}
+
+.btn-green {
+    color: var(--white-color);
+    transition: color .5s;
+    z-index: 100;
+    font-weight: bold;
+    font-weight: bold;
+}
+
+.btn-white {
+    border: 1px solid var(--main-color);
+    color: var(--main-color);
+    transition: color .5s;
+    z-index: 100;
+    font-weight: bold;
+}
+
+.btn-green::before,
+.btn-white::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -10%;
+    width: 0;
+    height: 100%;
+    transform: skewX(25deg);
+    z-index: -1;
+    transition: width .7s;
+}
+
+.btn-green::before {
+    background-color: var(--white-color);
+}
+
+.btn-white::before {
+    background-color: var(--main-color);
+}
+
+.btn-green:hover{
+    color: var(--main-color);
+}
+
+.btn-white:hover {
+    color: var(--white-color);
+}
+
+.btn-green:hover::before,
+.btn-white:hover::before {
+    width: 120%;
+}
+
+/* HEADER */
+
+
+
+
+.book-btn {
+    border: .2rem solid transparent;
+    background-color: var(--main-color);
+    color: var(--white-pinkish-color);
+    padding: 1.5rem 3rem;
+    transition: all .3s ease;
+    font-weight: bold;
+}
+
+.book-btn:hover {
+    background-color: transparent;
+    border: .2rem solid var(--main-color);
+    color: var(--main-color);
+}
+
+.book-btn:hover::before {
+    transform: scaleX(0);
+}
+
+
+
+
+
+/*                    ROOMS PAGE                   */
+
+.rooms-list {
+    color: var(--main-color);
+    padding: 0;
+    padding-bottom: 10rem;
+}
+
+.row-2 {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 8rem auto 5rem;
+    flex-direction: row !important;
+}
+
+.rooms-list select {
+    padding: .6rem;
+    border: .1rem solid var(--main-color);
+    outline: none;
+    background: transparent;
+    font-family: var(--main-font-1);
+}
+
+.rooms-list img,
+.our-menu img {
+    width: 100%;
+    height: 500px;
+}
+
+.rooms-list .col-2:not(:last-child) {
+    margin-right: 4rem;
+}
+
+.room-info {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--white-color);
+    color: white;
+}
+
+.room-info div {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.room-info h4 {
+    letter-spacing: 1px;
+    line-height: 1.4;
+}
+
+.room-info p {
+    line-height: 1.3;
+    font-family: var(--main-font-2);
+}
+
+.room-info a {
+    color: var(--main-color);
+    border-bottom: 1px solid var(--main-color);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding-bottom: .5rem;
+}
+
+.price {
+    font-size: 2rem;
+    margin: 1.5rem;
+}
+
+.price span {
+    font-size: 3.5rem;
+}
+
+/* Modal styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+}
+
+.modal-content {
+    background-color: transparent;
+    margin: 10% auto;
+    padding: 20px;
+    width: 80%;
+    max-width: 600px;
+    margin-top: -5px;
+    overflow: hidden;
+
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
